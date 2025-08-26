@@ -1,0 +1,13 @@
+﻿{
+  "Name": "ATENÇÃO",
+  "Type": "Element",
+  "Id": "eovKA7tiOk6QT_t3kW3bXA",
+  "Reference": "adA0uDyqI0mT96m1qXj95A/eovKA7tiOk6QT_t3kW3bXA",
+  "ParentRef": "adA0uDyqI0mT96m1qXj95A/qNyHL29DWkGaemcJYdGbdA",
+  "Created": "2025-08-19T17:27:57.6221015Z",
+  "Updated": "2025-08-19T17:27:57.6221015Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

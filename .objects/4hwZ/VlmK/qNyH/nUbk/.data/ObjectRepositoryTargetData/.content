@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="b56U-aQN8k-X0Mtyx9WCjQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cav.receita.fazenda.gov.br/ecac/Default.aspx" CVScreenId="ae0d62cb-90c4-4f2c-a033-3e94e4f52ca3" CvElementArea="569, 346, 224, 38" CvTextArea="592, 359, 177, 13" CvTextArgument="Certidöes e Situação Fiscal" CvType="Button" DesignTimeRectangle="574, 349, 217, 34" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='btn271' tag='A' /&gt;" Guid="1d509b1f-0306-464d-a061-b7c63447b689" ScopeSelectorArgument="&lt;html app='chrome.exe' title='eCAC - Centro Virtual de Atendimento' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7e45ca1aefc89cf0f56dc0fac35ec23b.png" xmlns="">0pmli-cG7zkWB7Kl-yRCQCA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

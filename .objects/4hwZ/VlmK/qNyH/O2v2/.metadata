@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Sair com Segurança",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "O2v2Jr-7jE6C7yBMamntUQ",
+  "Reference": "adA0uDyqI0mT96m1qXj95A/O2v2Jr-7jE6C7yBMamntUQ",
+  "ParentRef": "adA0uDyqI0mT96m1qXj95A/qNyHL29DWkGaemcJYdGbdA",
+  "Created": "2025-08-14T15:37:33.9282706Z",
+  "Updated": "2025-08-14T15:37:33.9282706Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

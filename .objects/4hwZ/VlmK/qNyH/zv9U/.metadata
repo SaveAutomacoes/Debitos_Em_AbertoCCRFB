@@ -1,0 +1,14 @@
+﻿{
+  "Name": "close",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "zv9UrBqbp0CAhsvPwbx-0Q",
+  "Reference": "adA0uDyqI0mT96m1qXj95A/zv9UrBqbp0CAhsvPwbx-0Q",
+  "ParentRef": "adA0uDyqI0mT96m1qXj95A/qNyHL29DWkGaemcJYdGbdA",
+  "Created": "2025-08-19T17:32:47.0749034Z",
+  "Updated": "2025-08-19T17:32:47.0749034Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

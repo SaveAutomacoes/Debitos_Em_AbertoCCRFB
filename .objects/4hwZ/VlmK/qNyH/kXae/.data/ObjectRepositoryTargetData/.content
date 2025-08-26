@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="TIQ32zG_EEipulr3ctoBYQ" Reference="adA0uDyqI0mT96m1qXj95A/kXaeD8eOGkyfkZEwqLx09Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cav.receita.fazenda.gov.br/ecac/Default.aspx" DesignTimeRectangle="609, 330, 398, 59" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='perfilAcesso' tag='P' /&gt;" Guid="8c273493-de97-4cd9-b4be-aace304ff753" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='eCAC - Centro Virtual de Atendimento' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="35a5ff6be730090d0eeadaadfa1f5eef.png" xmlns="">0KLZT5UaTW0itq7qPpOwdeA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

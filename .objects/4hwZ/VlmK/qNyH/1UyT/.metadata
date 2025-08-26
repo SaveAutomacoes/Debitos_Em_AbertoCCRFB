@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Inject JS - Abre os +",
+  "Type": "Element",
+  "Id": "1UyTycF_PUSXTRZNqrh9zQ",
+  "Reference": "adA0uDyqI0mT96m1qXj95A/1UyTycF_PUSXTRZNqrh9zQ",
+  "ParentRef": "adA0uDyqI0mT96m1qXj95A/qNyHL29DWkGaemcJYdGbdA",
+  "Created": "2025-08-14T13:49:48.0230119Z",
+  "Updated": "2025-08-14T13:49:48.0230119Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

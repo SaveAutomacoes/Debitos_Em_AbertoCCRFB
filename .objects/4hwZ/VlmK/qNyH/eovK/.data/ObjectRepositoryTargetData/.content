@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="m_cBxzYP7keDeoe3i1uWfw" Reference="adA0uDyqI0mT96m1qXj95A/eovKA7tiOk6QT_t3kW3bXA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cav.receita.fazenda.gov.br/ecac" CVScreenId="ede8d238-302d-4056-ac15-f3225f00253b" CvElementArea="618, 387, 19, 19" CvType="Icon" DesignTimeRectangle="616, 385, 23, 23" ElementType="Icon" Guid="d60b3568-4e61-4952-89ef-79e3943903f3" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABcAAAAXCAYAAADgKtSgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJmSURBVEhL7ZLNaxNhEMb7FzRg7UVBqigqqIgoevDi16lRadKDFiz1A6EYUUQxoJVe1KIBEepBD1oEUSziR0OLVfRQtVVCayuJaUIajGmTbXYTNx+bNAiPzEhCuu8mRqg3Dw+77zszv5l9Zmt+anH8K9XoLxZS/+GGqgqeHbqL5K1WKCc3sOg9N/ZMyNOrIjzvf8cwuX0tVIcVWt9VaM8vQ+3aj1hbA8fy0qRQ90c4gaW2BqQfnkf+sxO5t3cgH1/NIrg22I1U9yHI7WvKNigLp6nUmy3Q+rqQfnwR8TObMTf6lC1Sr1sgHVzCcOXcVsTt24T6snDyU7LUQXU0Q71xAOl7NiQu7UKic4+Qo5zaiMg+E3+pnmMIp4VJTYsg29ZDal0G+cQ6qNeaoJzeNK8BvUvN9YjsNSHVYxM4hnCyJGI28UTZD/cZEjuyAsrZLbzIQgOyiPMaa3kgPccQTh5SQcRcywC64wYtSxE7vByStZ7PmX7H77y/gVNioUiwwVLHoomj1sXFvKptoWUVikiZ3gvzGpTGCqp6oaSiNSVfkBlwcKPSiUn0a+rrK8JzM27Ejq0SJtRr9uhKaKFx5FOzAkOAz6kSUlIQyjcPomODmLFvF4AFfe/YjfBHJ6I+F+dTHdUbwimQjE5BDk5g2j2MoOs1vEMv4O514GunGZP2nfDad8DT0YjxB1cw8eoRxymP8qkuGQ1UggcEOEFczh6MPLldFJ2N4VPGcMEWnwvhL+8RHH2DwKeX8I8MwD/cz0860z3Fq7KlVLSgbCKCjBziaX5M+5AIexEPefhJZ7qnOOVVtdCF1C+F3jHxMjpqJAAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;html app='chrome.exe' title='eCAC - Centro Virtual de Atendimento' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="609, 382, 398, 59" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='perfilAcesso' tag='P' /&gt;" Guid="2d0c0d88-ae8d-4cae-b17b-af57685720cc" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c7086ab04e28535547413364efc2e555.png" xmlns="">0qxuYODO69EOz85XZu1RKPw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

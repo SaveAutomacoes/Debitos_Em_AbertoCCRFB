@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="c5n_HOsBt0OfdfTS-EKa5g" Reference="DRaOZbhlWkaD6Iu4Nuk-ug/QimIzOfCBEWFDRCBB3UvLA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cav.receita.fazenda.gov.br/ecac/Default.aspx" DesignTimeRectangle="1252, 398, 206, 32" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='btn259' tag='A' aaname='Pagamentos e Parcelamentos' /&gt;" Guid="bea5e526-8242-44be-8603-83e0a95331ad" ScopeSelectorArgument="&lt;html app='chrome.exe' title='eCAC - Centro Virtual de Atendimento' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <imageRef attrName="InformativeScreenshot" originalValue="23bcd38b9caaa6fabfc4eddd6d1144d9.png" xmlns="">0k0Rcpo3Fn066SCHyY1kagg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

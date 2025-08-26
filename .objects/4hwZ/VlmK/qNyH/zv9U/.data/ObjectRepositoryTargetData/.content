@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="zHOV8cSjCU6hHC3WE0PPXg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cav.receita.fazenda.gov.br/ecac/Default.aspx" CVScreenId="93d572b1-01e9-459d-bb81-49dab0a7cbd9" CvElementArea="979, 296, 22, 20" CvType="CloseButton" DesignTimeRectangle="981, 297, 19, 18" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='close' tag='SPAN' /&gt;" Guid="abe45775-904a-4d6a-a8ee-b97ecdfa08b5" ScopeSelectorArgument="&lt;html app='chrome.exe' title='eCAC - Centro Virtual de Atendimento' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="93d572b1-01e9-459d-bb81-49dab0a7cbd9" CvElementArea="979, 296, 22, 20" CvTextArea="628, 306, 135, 13" CvTextArgument="Alterar perfil de acesso" CvType="CloseButton" DesignTimeRectangle="608, 289, 400, 38" FuzzySelectorArgument="&lt;webctrl type='' class='ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix' tag='DIV' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Alterar perfil de acesso&amp;#xA;close' /&gt;" Guid="352befce-dc09-4eb9-a309-2538f592af31" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b96fb2fe00fc1ea31503dbb2d59b91ff.png" xmlns="">0_0zk3dTdqEONCs9R3QaAsA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

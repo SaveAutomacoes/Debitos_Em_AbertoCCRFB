@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Clica em Pagamentos e Parcelamentos",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "wqsJ5QKrZ0WpWzDl_znzoQ",
+  "Reference": "adA0uDyqI0mT96m1qXj95A/wqsJ5QKrZ0WpWzDl_znzoQ",
+  "ParentRef": "adA0uDyqI0mT96m1qXj95A/qNyHL29DWkGaemcJYdGbdA",
+  "Created": "2025-08-13T20:54:57.9525218Z",
+  "Updated": "2025-08-13T20:54:57.9525218Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
